@@ -1,0 +1,3076 @@
+/* =====================================================
+                GOOGLE FONT
+===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =====================================================
+                GLOBAL SETTINGS
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --primary-color:#ff7a00;
+    --primary-hover:#ff9633;
+    --dark-background:#0d1117;
+    --card-background:#161b22;
+    --white-color:#ffffff;
+    --light-text:#d6d6d6;
+
+}
+
+body{
+
+    background:var(--dark-background);
+    color:var(--white-color);
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/* =====================================================
+                WEBSITE HEADER
+===================================================== */
+
+.website_header{
+
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+
+    background:rgba(0,0,0,.75);
+
+    backdrop-filter:blur(12px);
+
+}
+
+/* =====================================================
+                MAIN NAVIGATION
+===================================================== */
+
+.main_navigation{
+
+    width:90%;
+    height:80px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* =====================================================
+                WEBSITE LOGO
+===================================================== */
+
+.website_logo{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:var(--primary-color);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.website_logo i{
+
+    font-size:30px;
+
+}
+
+/* =====================================================
+                NAVIGATION MENU
+===================================================== */
+
+.navigation_menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.navigation_menu li a{
+
+    color:var(--white-color);
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navigation_menu li a:hover{
+
+    color:var(--primary-color);
+
+}
+
+/* =====================================================
+                RIGHT SIDE BUTTONS
+===================================================== */
+
+.navigation_button_area{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* =====================================================
+                USER NAME
+===================================================== */
+
+.logged_in_user{
+
+    color:white;
+
+    font-size:15px;
+
+}
+
+.logged_in_user strong{
+
+    color:var(--primary-color);
+
+}
+
+/* =====================================================
+                BUTTON DESIGN
+===================================================== */
+
+.login_button,
+.join_now_button,
+.dashboard_button,
+.logout_button{
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+/* Login */
+
+.login_button{
+
+    color:white;
+
+    border:2px solid var(--primary-color);
+
+}
+
+.login_button:hover{
+
+    background:var(--primary-color);
+
+}
+
+/* Join */
+
+.join_now_button{
+
+    background:var(--primary-color);
+
+    color:white;
+
+}
+
+.join_now_button:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-3px);
+
+}
+
+/* Dashboard */
+
+.dashboard_button{
+
+    background:var(--primary-color);
+
+    color:white;
+
+}
+
+.dashboard_button:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/* Logout */
+
+.logout_button{
+
+    border:2px solid #ff4d4d;
+
+    color:#ff4d4d;
+
+}
+
+.logout_button:hover{
+
+    background:#ff4d4d;
+
+    color:white;
+
+}
+
+/* =====================================================
+                HERO SECTION
+===================================================== */
+
+.hero_section{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 10%;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.60),rgba(0,0,0,.70)),
+
+    url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1600&auto=format&fit=crop");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+/* =====================================================
+                HERO CONTENT
+===================================================== */
+
+.hero_content_container{
+
+    max-width:900px;
+
+}
+
+.hero_heading{
+
+    font-size:65px;
+
+    line-height:1.2;
+
+    font-weight:800;
+
+}
+
+.hero_description{
+
+    margin:25px auto;
+
+    max-width:700px;
+
+    color:var(--light-text);
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+                HERO BUTTONS
+===================================================== */
+
+.hero_button_group{
+
+    margin-top:35px;
+
+}
+
+.primary_button,
+.secondary_button{
+
+    display:inline-block;
+
+    margin:10px;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.primary_button{
+
+    background:var(--primary-color);
+
+    color:white;
+
+}
+
+.primary_button:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-3px);
+
+}
+
+.secondary_button{
+
+    border:2px solid white;
+
+    color:white;
+
+}
+
+.secondary_button:hover{
+
+    background:white;
+
+    color:black;
+
+}
+
+/* =====================================================
+            COMMON SECTION HEADING
+===================================================== */
+
+.section_heading_container{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.section_main_heading{
+
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+.section_sub_heading{
+
+    color:var(--light-text);
+    font-size:18px;
+
+}
+
+/* =====================================================
+            WHY CHOOSE FITLIFE SECTION
+===================================================== */
+
+.why_choose_fitlife_section{
+
+    padding:100px 10%;
+
+}
+
+/* =====================================================
+            FEATURE CARD CONTAINER
+===================================================== */
+
+.fitness_features_container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+/* =====================================================
+            INDIVIDUAL FEATURE CARD
+===================================================== */
+
+.fitness_feature_card{
+
+    background:var(--card-background);
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.fitness_feature_card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 40px rgba(255,122,0,.30);
+
+}
+
+/* =====================================================
+            FEATURE ICON
+===================================================== */
+
+.feature_icon_box{
+
+    width:80px;
+
+    height:80px;
+
+    margin:auto auto 25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,122,0,.12);
+
+}
+
+.feature_icon_box i{
+
+    font-size:38px;
+
+    color:var(--primary-color);
+
+}
+
+/* =====================================================
+            FEATURE TEXT
+===================================================== */
+
+.feature_card_heading{
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+}
+
+.feature_card_description{
+
+    color:var(--light-text);
+
+    line-height:1.8;
+
+}
+
+/* =====================================================
+            FITNESS PROGRAM SECTION
+===================================================== */
+
+.fitness_programs_section{
+
+    padding:100px 10%;
+
+}
+
+/* =====================================================
+            PROGRAM GRID
+===================================================== */
+
+.fitness_program_cards_container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+/* =====================================================
+            PROGRAM CARD
+===================================================== */
+
+.fitness_program_card{
+
+    background:var(--card-background);
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.fitness_program_card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(255,122,0,.35);
+
+}
+
+/* =====================================================
+            PROGRAM ICON
+===================================================== */
+
+.program_icon_box{
+
+    width:85px;
+
+    height:85px;
+
+    margin:auto auto 25px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(255,122,0,.12);
+
+}
+
+.program_icon_box i{
+
+    color:var(--primary-color);
+
+    font-size:40px;
+
+}
+
+/* =====================================================
+            PROGRAM CONTENT
+===================================================== */
+
+.program_card_heading{
+
+    font-size:24px;
+
+    margin-bottom:15px;
+
+}
+
+.program_card_description{
+
+    color:var(--light-text);
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+/* =====================================================
+            PROGRAM BUTTON
+===================================================== */
+
+.program_read_more_button{
+
+    display:inline-block;
+
+    padding:12px 28px;
+
+    background:var(--primary-color);
+
+    color:white;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.program_read_more_button:hover{
+
+    background:var(--primary-hover);
+
+    transform:translateY(-3px);
+
+}
+
+/* =====================================================
+            FITNESS STATISTICS
+===================================================== */
+
+.fitness_statistics_section{
+
+    padding:80px 10%;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+}
+
+/* =====================================================
+            STATISTICS CARD
+===================================================== */
+
+.statistics_card{
+
+    background:var(--card-background);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:45px 25px;
+
+    transition:.4s;
+
+}
+
+.statistics_card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(255,122,0,.30);
+
+}
+
+/* =====================================================
+            STATISTICS NUMBER
+===================================================== */
+
+.statistics_number{
+
+    color:var(--primary-color);
+
+    font-size:48px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+/* =====================================================
+            STATISTICS TITLE
+===================================================== */
+
+.statistics_title{
+
+    color:var(--light-text);
+
+    font-size:18px;
+
+}
+
+/* =====================================================
+            MEMBER TESTIMONIAL SECTION
+===================================================== */
+
+.member_testimonial_section{
+
+    padding:100px 10%;
+
+}
+
+.testimonial_card_container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.member_testimonial_card{
+
+    max-width:750px;
+
+    width:100%;
+
+    background:var(--card-background);
+
+    border-radius:20px;
+
+    padding:50px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.member_testimonial_card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(255,122,0,.30);
+
+}
+
+/* =====================================================
+            STAR RATING
+===================================================== */
+
+.member_rating{
+
+    margin-bottom:25px;
+
+}
+
+.member_rating i{
+
+    color:#FFD700;
+
+    font-size:22px;
+
+    margin:0 3px;
+
+}
+
+/* =====================================================
+            TESTIMONIAL TEXT
+===================================================== */
+
+.testimonial_message{
+
+    color:var(--light-text);
+
+    font-size:19px;
+
+    line-height:1.9;
+
+}
+
+.member_name{
+
+    margin-top:30px;
+
+    color:var(--primary-color);
+
+    font-size:22px;
+
+}
+
+/* =====================================================
+            JOIN FITLIFE SECTION
+===================================================== */
+
+.join_fitlife_section{
+
+    padding:90px 10%;
+
+    background:linear-gradient(45deg,#ff7a00,#ff4500);
+
+    text-align:center;
+
+}
+
+.join_fitlife_container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.join_fitlife_heading{
+
+    font-size:46px;
+
+    margin-bottom:20px;
+
+}
+
+.join_fitlife_description{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.join_fitlife_button{
+
+    display:inline-block;
+
+    background:white;
+
+    color:#ff4500;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.join_fitlife_button:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* =====================================================
+            WEBSITE FOOTER
+===================================================== */
+
+.website_footer{
+
+    background:#080b10;
+
+    padding:70px 10% 30px;
+
+}
+
+.footer_content_container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:50px;
+
+}
+
+.footer_logo{
+
+    color:var(--primary-color);
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+}
+
+.footer_description{
+
+    color:var(--light-text);
+
+    line-height:1.8;
+
+}
+
+.footer_heading{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+/* =====================================================
+            FOOTER LINKS
+===================================================== */
+
+.footer_navigation_links{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.footer_navigation_links a{
+
+    color:var(--light-text);
+
+    transition:.3s;
+
+}
+
+.footer_navigation_links a:hover{
+
+    color:var(--primary-color);
+
+    padding-left:10px;
+
+}
+
+/* =====================================================
+            SOCIAL ICONS
+===================================================== */
+
+.social_media_icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social_icon{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#1a1f28;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.social_icon:hover{
+
+    background:var(--primary-color);
+
+    transform:translateY(-5px);
+
+}
+
+/* =====================================================
+            FOOTER BOTTOM
+===================================================== */
+
+.footer_divider{
+
+    margin:40px 0 25px;
+
+    border:none;
+
+    height:1px;
+
+    background:#333;
+
+}
+
+.footer_bottom_section{
+
+    text-align:center;
+
+}
+
+.copyright_text{
+
+    color:#bfbfbf;
+
+    font-size:15px;
+
+}
+
+/* =====================================================
+            RESPONSIVE DESIGN
+===================================================== */
+
+@media(max-width:992px){
+
+.hero_heading{
+
+    font-size:50px;
+
+}
+
+.main_navigation{
+
+    flex-wrap:wrap;
+
+    height:auto;
+
+    padding:20px 0;
+
+}
+
+.navigation_menu{
+
+    width:100%;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+.navigation_button_area{
+
+    margin-top:20px;
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero_section{
+
+    padding:120px 8% 80px;
+
+    height:auto;
+
+}
+
+.hero_heading{
+
+    font-size:40px;
+
+}
+
+.hero_description{
+
+    font-size:16px;
+
+}
+
+.hero_button_group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.primary_button,
+.secondary_button{
+
+    width:250px;
+
+    text-align:center;
+
+}
+
+.section_main_heading{
+
+    font-size:34px;
+
+}
+
+.join_fitlife_heading{
+
+    font-size:34px;
+
+}
+
+.member_testimonial_card{
+
+    padding:35px;
+
+}
+
+.footer_content_container{
+
+    text-align:center;
+
+}
+
+.social_media_icons{
+
+    justify-content:center;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.website_logo{
+
+    font-size:24px;
+
+}
+
+.hero_heading{
+
+    font-size:32px;
+
+}
+
+.section_main_heading{
+
+    font-size:28px;
+
+}
+
+.statistics_number{
+
+    font-size:36px;
+
+}
+
+.join_fitlife_heading{
+
+    font-size:28px;
+
+}
+
+.navigation_menu{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.navigation_button_area{
+
+    flex-direction:column;
+
+}
+
+.login_button,
+.join_now_button,
+.dashboard_button,
+.logout_button{
+
+    width:220px;
+
+    text-align:center;
+
+}
+
+}
+
+/* =====================================
+        WORKOUT HERO SECTION
+===================================== */
+
+.workout_hero_section{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:120px 10% 80px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.70)),
+    url("images/workout-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.workout_hero_content{
+
+    max-width:800px;
+
+}
+
+.workout_hero_heading{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.workout_hero_description{
+
+    font-size:18px;
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+}
+
+
+/* =====================================
+        WORKOUT PLANS
+===================================== */
+
+.workout_plans_section{
+
+    padding:100px 10%;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+
+/* =====================================
+        WORKOUT CARD
+===================================== */
+
+.workout_plan_card{
+
+    background:#161b22;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.30);
+
+}
+
+.workout_plan_card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(255,122,0,.35);
+
+}
+
+
+/* =====================================
+        WORKOUT IMAGE
+===================================== */
+
+.workout_plan_image{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+
+/* =====================================
+        WORKOUT TITLE
+===================================== */
+
+.workout_plan_title{
+
+    font-size:28px;
+
+    color:#ff7a00;
+
+    margin:25px;
+
+}
+
+
+/* =====================================
+        WORKOUT DESCRIPTION
+===================================== */
+
+.workout_plan_description{
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+    margin:0 25px 30px;
+
+}
+
+
+/* =====================================
+        START BUTTON
+===================================== */
+
+.workout_start_button{
+
+    margin:0 25px 30px;
+
+    display:inline-block;
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#ff7a00;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.workout_start_button:hover{
+
+    background:#ff9633;
+
+    transform:translateY(-3px);
+
+}
+
+
+/* =====================================
+        BENEFITS SECTION
+===================================== */
+
+.exercise_benefits_section{
+
+    padding:100px 10%;
+
+    background:#0f141b;
+
+}
+
+.exercise_benefits_heading{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+}
+
+.exercise_benefits_container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+
+/* =====================================
+        BENEFIT CARD
+===================================== */
+
+.exercise_benefit_card{
+
+    background:#161b22;
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+.exercise_benefit_card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(255,122,0,.25);
+
+}
+
+
+/* =====================================
+        BENEFIT ICON
+===================================== */
+
+.benefit_icon{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+}
+
+
+/* =====================================
+        BENEFIT TITLE
+===================================== */
+
+.benefit_title{
+
+    font-size:24px;
+
+    color:#ff7a00;
+
+    margin-bottom:15px;
+
+}
+
+
+/* =====================================
+        BENEFIT DESCRIPTION
+===================================== */
+
+.benefit_description{
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+}
+
+
+/* =====================================
+        RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+.workout_hero_heading{
+
+    font-size:42px;
+
+}
+
+.workout_hero_description{
+
+    font-size:16px;
+
+}
+
+.workout_plans_section{
+
+    grid-template-columns:1fr;
+
+}
+
+.exercise_benefits_container{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+/* =====================================
+   NUTRITION HERO SECTION
+===================================== */
+
+.nutrition_hero_section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 10% 80px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.70)
+        ),
+        url("images/nutrition-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.nutrition_hero_content {
+    max-width: 850px;
+}
+
+.nutrition_hero_heading {
+    font-size: 60px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.nutrition_hero_description {
+    color: #d6d6d6;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   NUTRITION SECTION
+===================================== */
+
+.nutrition_information_section {
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+}
+
+
+/* =====================================
+   NUTRITION CARD
+===================================== */
+
+.nutrition_information_card {
+    background: #161b22;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.nutrition_information_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(255, 122, 0, 0.35);
+}
+
+
+/* =====================================
+   CARD IMAGE
+===================================== */
+
+.nutrition_card_image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   CARD HEADING
+===================================== */
+
+.nutrition_card_heading {
+    color: #ff7a00;
+    font-size: 28px;
+    margin: 25px 25px 15px;
+}
+
+
+/* =====================================
+   CARD DESCRIPTION
+===================================== */
+
+.nutrition_card_description {
+    color: #d6d6d6;
+    line-height: 1.8;
+    margin: 0 25px 30px;
+}
+/* =====================================
+   HEALTHY TIPS
+===================================== */
+
+.healthy_eating_tips_section {
+    padding: 100px 10%;
+    background: #0f141b;
+}
+
+.healthy_tips_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+
+/* =====================================
+   TIP CARD
+===================================== */
+
+.healthy_tip_card {
+    background: #161b22;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 30px;
+    transition: 0.3s;
+}
+
+.healthy_tip_card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(255, 122, 0, 0.30);
+}
+
+
+/* =====================================
+   TIP ICON
+===================================== */
+
+.healthy_tip_card i {
+    font-size: 50px;
+    color: #ff7a00;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   TIP TITLE
+===================================== */
+
+.healthy_tip_heading {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   TIP DESCRIPTION
+===================================== */
+
+.healthy_tip_description {
+    color: #d6d6d6;
+    line-height: 1.8;
+}
+/* =====================================
+   CTA SECTION
+===================================== */
+
+.nutrition_cta_section {
+    padding: 90px 10%;
+
+    background:
+        linear-gradient(
+            45deg,
+            #ff7a00,
+            #ff4500
+        );
+
+    text-align: center;
+}
+
+.nutrition_cta_container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.nutrition_cta_heading {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.nutrition_cta_description {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.nutrition_cta_button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: white;
+    color: #ff4500;
+    border-radius: 35px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nutrition_cta_button:hover {
+    transform: translateY(-5px);
+}
+
+/* =====================================
+        LOGIN PAGE RESET
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* =====================================
+        BACKGROUND
+===================================== */
+
+.login-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+/* =====================================
+        LOGIN BOX
+===================================== */
+
+.login-box{
+
+    width:400px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+
+}
+
+
+/* =====================================
+        LOGO
+===================================== */
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:#ff6600;
+
+    margin-bottom:20px;
+
+}
+
+
+/* =====================================
+        HEADING
+===================================== */
+
+.login-box h2{
+
+    color:#ff6600;
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+}
+
+
+/* =====================================
+        INPUT
+===================================== */
+
+.login-box input{
+
+    width:100%;
+
+    height:50px;
+
+    padding:10px 15px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+
+.login-box input:focus{
+
+    border-color:#ff6600;
+
+}
+
+
+/* =====================================
+        BUTTON
+===================================== */
+
+.login-box .btn{
+
+    width:100%;
+
+    height:50px;
+
+    background:#ff6600;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+
+.login-box .btn:hover{
+
+    background:#e65c00;
+
+}
+
+
+/* =====================================
+        REGISTER LINK
+===================================== */
+
+.login-box p{
+
+    margin-top:20px;
+
+    font-size:15px;
+
+}
+
+
+.login-box a{
+
+    color:#ff6600;
+
+    font-weight:bold;
+
+    text-decoration:none;
+
+}
+
+
+/* =====================================
+        MOBILE
+===================================== */
+
+@media(max-width:480px){
+
+    .login-box{
+
+        width:90%;
+
+        padding:30px;
+
+    }
+
+
+    .login-box h2{
+
+        font-size:25px;
+
+    }
+
+}
+/* =====================================
+        CONTACT PAGE
+===================================== */
+
+
+/* HEADER */
+
+.contact-header{
+
+    background:#111;
+
+    padding:20px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.contact-header h1{
+
+    color:#ff6600;
+
+    font-size:32px;
+
+}
+
+
+
+/* NAVIGATION */
+
+.contact-menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:25px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+
+.contact-menu a:hover{
+
+    color:#ff6600;
+
+}
+
+
+
+/* CONTACT BACKGROUND */
+
+.contact-section{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+/* CONTACT CARD */
+
+.contact-box{
+
+    width:450px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+    text-align:center;
+
+}
+
+
+
+.contact-box h2{
+
+    color:#ff6600;
+
+    margin-bottom:25px;
+
+    font-size:30px;
+
+}
+
+
+
+/* FORM */
+
+.contact-form input,
+.contact-form textarea{
+
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+
+
+.contact-form textarea{
+
+    height:120px;
+
+    resize:none;
+
+}
+
+
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border-color:#ff6600;
+
+}
+
+
+
+/* BUTTON */
+
+.contact-form button{
+
+
+    width:100%;
+
+    padding:14px;
+
+    background:#ff6600;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.contact-form button:hover{
+
+    background:#e65c00;
+
+}
+
+
+
+/* FOOTER */
+
+.contact-footer{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+
+.contact-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+.contact-menu{
+
+    text-align:center;
+
+}
+
+
+.contact-menu a{
+
+    display:inline-block;
+
+    margin:8px;
+
+}
+
+
+.contact-box{
+
+    width:90%;
+
+    padding:30px;
+
+}
+
+
+}
+/* =====================================
+        BMI PAGE
+===================================== */
+
+
+/* HEADER */
+
+.bmi-header{
+
+    background:#111;
+
+    padding:20px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.bmi-header h1{
+
+    color:#ff6600;
+
+    font-size:32px;
+
+}
+
+
+
+/* NAVIGATION */
+
+.bmi-menu a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:25px;
+
+    transition:.3s;
+
+}
+
+
+.bmi-menu a:hover{
+
+    color:#ff6600;
+
+}
+
+
+
+/* BMI BACKGROUND */
+
+.bmi-section{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1490645935967-10de6ba17061");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+
+/* BMI CARD */
+
+.bmi-box{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+}
+
+
+
+.bmi-box h2{
+
+    color:#ff6600;
+
+    font-size:30px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* INPUTS */
+
+.bmi-box input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+
+
+.bmi-box input:focus{
+
+    border-color:#ff6600;
+
+}
+
+
+
+/* BUTTON */
+
+.bmi-box button{
+
+    width:100%;
+
+    padding:14px;
+
+    background:#ff6600;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.bmi-box button:hover{
+
+    background:#e65c00;
+
+}
+
+
+
+/* RESULT */
+
+#bmi-result{
+
+    margin-top:25px;
+
+    color:#222;
+
+    font-size:22px;
+
+}
+
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+
+.bmi-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+.bmi-menu{
+
+    text-align:center;
+
+}
+
+
+.bmi-menu a{
+
+    display:inline-block;
+
+    margin:8px;
+
+}
+
+
+.bmi-box{
+
+    width:90%;
+
+    padding:30px;
+
+}
+
+
+}
+/* =====================================
+        DIET PAGE HERO
+===================================== */
+
+/* ===========================
+      HERO SECTION
+=========================== */
+
+.diet_banner_area{
+    height:60vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.diet_banner_heading{
+    font-size:48px;
+    color:#ff7a00;
+}
+
+.diet_banner_text{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* ===========================
+      DIET CARDS
+=========================== */
+
+.diet_plan_container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:70px 8%;
+    background:#111;
+}
+
+.diet_plan_card{
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    transition:.3s;
+}
+
+.diet_plan_card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(255,122,0,.3);
+}
+
+.diet_plan_image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.diet_plan_title{
+    color:#ff7a00;
+    margin:20px 0 10px;
+}
+
+.diet_plan_description{
+    color:#ddd;
+    padding:0 20px 20px;
+}
+
+.diet_plan_button{
+    display:inline-block;
+    margin-bottom:25px;
+    padding:12px 25px;
+    background:#ff7a00;
+    color:#fff;
+    border-radius:30px;
+    text-decoration:none;
+}
+
+/* ===========================
+      HEALTHY TIPS
+=========================== */
+
+.healthy_food_tips_section{
+    padding:70px 8%;
+    background:#181818;
+    text-align:center;
+}
+
+.healthy_food_tip_container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.healthy_food_tip_card{
+    background:#242424;
+    padding:25px;
+    border-radius:15px;
+}
+
+.healthy_food_tip_card i{
+    font-size:40px;
+    color:#ff7a00;
+    margin-bottom:15px;
+}
+
+.healthy_food_tip_card h3{
+    margin-bottom:10px;
+}
+
+.healthy_food_tip_card p{
+    color:#ccc;
+}
+
+/* ===========================
+      CTA
+=========================== */
+
+.diet_join_section{
+    background:#ff7a00;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.diet_join_heading{
+    color:white;
+    margin-bottom:15px;
+}
+
+.diet_join_description{
+    color:white;
+    margin-bottom:25px;
+}
+
+.join_now_button{
+    background:white;
+    color:#ff7a00;
+    padding:12px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===========================
+      FOOTER
+=========================== */
+
+.diet_footer_section{
+    background:#0b0b0b;
+    text-align:center;
+    padding:20px;
+    color:#bbb;
+}
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.diet_banner_heading{
+    font-size:34px;
+}
+
+.diet_banner_text{
+    font-size:16px;
+}
+
+}
+
+/* =================================
+   LOGOUT PAGE
+================================= */
+
+.logout-page {
+
+    min-height: 100vh;
+
+    background: #0d1117;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =================================
+   LOGOUT BOX
+================================= */
+
+.logout-box {
+
+    width: 450px;
+
+    max-width: 100%;
+
+    background: #161b22;
+
+    padding: 50px 35px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+
+/* =================================
+   SUCCESS ICON
+================================= */
+
+.logout-icon {
+
+    width: 80px;
+
+    height: 80px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #ff7a00;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 40px;
+
+    font-weight: bold;
+}
+
+
+/* =================================
+   HEADING
+================================= */
+
+.logout-box h1 {
+
+    color: white;
+
+    font-size: 36px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.logout-box p {
+
+    color: #d6d6d6;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   BUTTON AREA
+================================= */
+
+.logout-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =================================
+   LOGIN BUTTON
+================================= */
+
+.login-button {
+
+    display: inline-block;
+
+    padding: 13px 28px;
+
+    background: #ff7a00;
+
+    color: white;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.login-button:hover {
+
+    background: #ff9633;
+
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   HOME BUTTON
+================================= */
+
+.home-button {
+
+    display: inline-block;
+
+    padding: 13px 28px;
+
+    border: 2px solid #ff7a00;
+
+    color: #ff7a00;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.home-button:hover {
+
+    background: #ff7a00;
+
+    color: white;
+
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+    .logout-box {
+
+        padding: 40px 25px;
+    }
+
+    .logout-box h1 {
+
+        font-size: 30px;
+    }
+
+    .logout-box p {
+
+        font-size: 15px;
+    }
+
+    .logout-buttons {
+
+        flex-direction: column;
+    }
+
+    .login-button,
+    .home-button {
+
+        width: 100%;
+
+        box-sizing: border-box;
+    }
+
+}
+
+/* =================================
+   DASHBOARD PAGE
+================================= */
+
+.dashboard {
+
+    min-height: 100vh;
+
+    background: #0d1117;
+
+    padding: 50px 8%;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.dashboard-header {
+
+    height: 80px;
+
+    padding: 0 8%;
+
+    background: #080b10;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* =================================
+   LOGO
+================================= */
+
+.logo {
+
+    color: #ff7a00;
+
+    font-size: 30px;
+
+    font-weight: bold;
+}
+
+
+/* =================================
+   LOGOUT
+================================= */
+
+.logout-button {
+
+    padding: 10px 25px;
+
+    border: 2px solid #ff4d4d;
+
+    border-radius: 25px;
+
+    color: #ff4d4d;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.logout-button:hover {
+
+    background: #ff4d4d;
+
+    color: white;
+}
+
+
+/* =================================
+   WELCOME
+================================= */
+
+.welcome {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+
+.welcome h1 {
+
+    color: white;
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+}
+
+
+.welcome p {
+
+    color: #d6d6d6;
+
+    font-size: 17px;
+}
+
+
+/* =================================
+   CARDS
+================================= */
+
+.dashboard-cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* =================================
+   CARD
+================================= */
+
+.dashboard-card {
+
+    background: #161b22;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+.dashboard-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(255, 122, 0, 0.3);
+}
+
+
+/* =================================
+   ICON
+================================= */
+
+.card-icon {
+
+    font-size: 50px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   CARD TITLE
+================================= */
+
+.dashboard-card h2 {
+
+    color: #ff7a00;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   CARD TEXT
+================================= */
+
+.dashboard-card p {
+
+    color: #d6d6d6;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   CARD BUTTON
+================================= */
+
+.dashboard-card a {
+
+    display: inline-block;
+
+    padding: 11px 25px;
+
+    background: #ff7a00;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.dashboard-card a:hover {
+
+    background: #ff9633;
+
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+    .dashboard-header {
+
+        padding: 0 5%;
+    }
+
+    .dashboard {
+
+        padding: 40px 5%;
+    }
+
+    .logo {
+
+        font-size: 25px;
+    }
+
+    .welcome h1 {
+
+        font-size: 30px;
+    }
+
+    .dashboard-cards {
+
+        grid-template-columns: 1fr;
+    }
+
+}
